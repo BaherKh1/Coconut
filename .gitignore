@@ -1,0 +1,6 @@
+node_modules/
+tests/shots/
+tests/_*
+.vercel/
+.DS_Store
+Thumbs.db

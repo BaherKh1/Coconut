@@ -1,0 +1,167 @@
+{
+  "generatedAt": "2026-12-17T21:16:13.496Z",
+  "note": "Local runtime copies. The offline page loads these from ./assets via src/lib/assets.js (Three.js lives in ./vendor/three).",
+  "assets": [
+    {
+      "path": "fonts/cormorant-garamond-latin.woff2",
+      "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtK.woff2",
+      "bytes": 37640,
+      "sha256": "d80df8ff5aecd299a61549f9e29ab1ed0b9b05f4ea71d50fe978e07d5240b235",
+      "contentType": "font/woff2"
+    },
+    {
+      "path": "fonts/figtree-latin.woff2",
+      "url": "https://fonts.gstatic.com/s/figtree/v9/_Xms-HUzqDCFdgfMm4S9DQ.woff2",
+      "bytes": 20156,
+      "sha256": "4ba7d3d096695818fe0686be4f1e82c6b05134e18a22260336130335027462dd",
+      "contentType": "font/woff2"
+    },
+    {
+      "path": "fonts/parisienne-latin.woff2",
+      "url": "https://fonts.gstatic.com/s/parisienne/v14/E21i_d3kivvAkxhLEVZpQyhwDw.woff2",
+      "bytes": 22600,
+      "sha256": "cf3c285d1ec1ee935746c475ca71e20d9f1fc3b5d62166e2523acdd0737e239c",
+      "contentType": "font/woff2"
+    },
+    {
+      "path": "images/chunks-sheet.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261203_110558_92470c32-4ba7-4f45-a855-64eddfb0a0b8.png",
+      "bytes": 3650065,
+      "sha256": "1e775706fe1484a2022bdd3c88712280fe2380580d3ed84f6caf59446fc5f40e",
+      "contentType": "image/png"
+    },
+    {
+      "path": "images/hero-poster.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261203_110247_1c233d48-f978-443f-b68a-6f1085fb7098.png",
+      "bytes": 4437923,
+      "sha256": "f69c6a6bd68eba59ad45a13abc701b80ea96d76e513030c11d3b3667a0f18b63",
+      "contentType": "image/png"
+    },
+    {
+      "path": "images/jars/classic.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261203_110237_514d350d-72c2-4c09-b697-63160b8fc6ba.png",
+      "bytes": 4685486,
+      "sha256": "e4f73bc93f0a0ddafdeda0f17861ce65b913718cada4b5c61052aed3b56b01e3",
+      "contentType": "image/png"
+    },
+    {
+      "path": "images/jars/coffee.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261203_110344_3717fca4-7883-4254-a765-f263ae5e1b46.png",
+      "bytes": 4599433,
+      "sha256": "f04ffed39d6491b7121bcf8872931ff15f71e98457d8e3111cd3112efda48360",
+      "contentType": "image/png"
+    },
+    {
+      "path": "images/jars/gula.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261203_110339_75748393-5e42-4030-bb7a-e4c741d7bae7.png",
+      "bytes": 4619951,
+      "sha256": "0a54cb853ea84b7a4e7bc0bef8564de50789c8493759ebdd2390270e9b38b067",
+      "contentType": "image/png"
+    },
+    {
+      "path": "images/jars/pandan.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261203_110336_e75370a1-6d99-42d2-8c84-5f16706e4fc6.png",
+      "bytes": 4539733,
+      "sha256": "b287d5f55a295374690b3929190783840a8837af947256f88693949865c89120",
+      "contentType": "image/png"
+    },
+    {
+      "path": "images/jars/salted.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261203_110347_e6edf1a7-d811-41e0-9d85-e25bee17ad39.png",
+      "bytes": 4499946,
+      "sha256": "215cfba4439ce6177c6d0dcdcb76cb5259f4826ca799ef5e3e03026e51102644",
+      "contentType": "image/png"
+    },
+    {
+      "path": "images/jars/ube.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261203_110350_c7bdb905-afa4-479f-bd4a-bdfa3784607a.png",
+      "bytes": 4456813,
+      "sha256": "d9fcd5a833d808b0eca4ce6656a879e6f888aacfaa051918d78179cd4a2a7fbe",
+      "contentType": "image/png"
+    },
+    {
+      "path": "images/story-poster.png",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261203_110405_4bf4c657-74df-4f8c-86a6-9b1183e7d58a.png",
+      "bytes": 4163269,
+      "sha256": "690a875ca1fd33c55327205b0183e2c9f63706d5aa60a8846bc3f13f94dd6c11",
+      "contentType": "image/png"
+    },
+    {
+      "path": "models/jar-classic.glb",
+      "url": "https://cdn.jsdelivr.net/gh/MahumSamar/kalapa-jars@v1/jar-classic.glb",
+      "bytes": 1010000,
+      "sha256": "cb55b3312790e168c82e7cc544b58d4f5a8f234e339a903e0ce6e62f6fb1c422",
+      "contentType": "model/gltf-binary"
+    },
+    {
+      "path": "models/jar-coffee.glb",
+      "url": "https://cdn.jsdelivr.net/gh/MahumSamar/kalapa-jars@v1/jar-coffee.glb",
+      "bytes": 1002156,
+      "sha256": "abaf9ebcf9f41f887c9e111cde03267aadd541663093d8969331a069e2a3d4d4",
+      "contentType": "model/gltf-binary"
+    },
+    {
+      "path": "models/jar-gula.glb",
+      "url": "https://cdn.jsdelivr.net/gh/MahumSamar/kalapa-jars@v1/jar-gula.glb",
+      "bytes": 992224,
+      "sha256": "7e8bd62dd64ca423cbd73010da9c4692831304be8a68eafe922dc6f168075438",
+      "contentType": "model/gltf-binary"
+    },
+    {
+      "path": "models/jar-pandan.glb",
+      "url": "https://cdn.jsdelivr.net/gh/MahumSamar/kalapa-jars@v1/jar-pandan.glb",
+      "bytes": 971860,
+      "sha256": "bf79ac76719184eb5efe54c6a3afd221de24d3fc18d59993e9e85e4250252e75",
+      "contentType": "model/gltf-binary"
+    },
+    {
+      "path": "models/jar-salted.glb",
+      "url": "https://cdn.jsdelivr.net/gh/MahumSamar/kalapa-jars@v1/jar-salted.glb",
+      "bytes": 1030000,
+      "sha256": "000f27394d650ad2d25241eb047206a1bbdbcedac0b2e56a0c7670cc98fdd74c",
+      "contentType": "model/gltf-binary"
+    },
+    {
+      "path": "models/jar-ube.glb",
+      "url": "https://cdn.jsdelivr.net/gh/MahumSamar/kalapa-jars@v1/jar-ube.glb",
+      "bytes": 1066624,
+      "sha256": "fe83354293b1e3beaa075d67256da4f5311b751cafb5b6807e3446c49e91f601",
+      "contentType": "model/gltf-binary"
+    },
+    {
+      "path": "videos/clip-a-25.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261203_110520_af03bfb7-b779-46ab-bf3a-d5153167e9cb.mp4",
+      "bytes": 6247354,
+      "sha256": "42c3f594475c2c9441487659eeb9854f44682e9eb37d351b3cff85565d50e4f5",
+      "contentType": "video/mp4"
+    },
+    {
+      "path": "videos/clip-a-60.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261203_120117_9e31ff2f-d21c-4974-966e-41a3a6fb618a.mp4",
+      "bytes": 6264802,
+      "sha256": "5ad518a718481508632acc7f2534ba7192c10ee530be76388b2883d1e46faccb",
+      "contentType": "video/mp4"
+    },
+    {
+      "path": "videos/clip-b-25.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261203_110524_30f8b3f6-b9ee-47e6-8146-a3eef7d87e11.mp4",
+      "bytes": 2725595,
+      "sha256": "473fd04217f82fdbadd46a2ff812c4a14b9229df6db33fa9dd146056ff57265d",
+      "contentType": "video/mp4"
+    },
+    {
+      "path": "videos/clip-b-60.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261203_120121_343934eb-b6e7-448d-a3a3-c5ed272a4ce8.mp4",
+      "bytes": 1520563,
+      "sha256": "d8ca9323451d8719ec7cddc19adae0757302c58292a0df9b40627f7d414c67cb",
+      "contentType": "video/mp4"
+    },
+    {
+      "path": "videos/story-loop.mp4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261203_110526_347468cc-5a8d-4f36-b0c7-4fb8c9aaed48.mp4",
+      "bytes": 3548365,
+      "sha256": "5e55fdf3f55b890a4f506e92591eccfe4b9f56c8a95f383486508cae8821a911",
+      "contentType": "video/mp4"
+    }
+  ]
+}

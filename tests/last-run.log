@@ -1,0 +1,500 @@
+﻿
+ÔöÇÔöÇ Static deliverable (index.html)
+  PASS  index.html is a compact self-contained page shell (100 KB ÔÇô 2 MB)
+  PASS  no external <script src> tags
+  PASS  no external stylesheet links
+  PASS  exactly three @font-face rules
+  PASS  three WOFF2 fonts embedded as base64
+  PASS  all embedded fonts use font-display: swap
+  PASS  no external font file URLs remain
+  PASS  import map maps "three" to the local vendored three@0.170.0 build
+  PASS  import map maps "three/addons/" to local vendored examples/jsm/
+  PASS  jar GLBs and label stills resolve to local assets/ paths
+  PASS  hero poster references local assets/images/hero-poster.png
+  PASS  story poster references local assets/images/story-poster.png
+  PASS  coconut chunk sheet references local assets/images/chunks-sheet.png
+  PASS  60 fps clip A references local assets/videos/clip-a-60.mp4
+  PASS  60 fps clip B references local assets/videos/clip-b-60.mp4
+  PASS  25 fps clip A references local assets/videos/clip-a-25.mp4
+  PASS  25 fps clip B references local assets/videos/clip-b-25.mp4
+  PASS  story loop references local assets/videos/story-loop.mp4
+  PASS  worker source has been inlined (no build-time define left)
+  PASS  WebCodecs cache worker + rVFC 25 fps fallback present
+  PASS  no framework / animation library bundled
+  PASS  no external http(s) URLs remain in the built page
+  PASS  all 25 local runtime files exist under assets/ and vendor/
+  PASS  flavour copy present: Classic
+  PASS  flavour copy present: Pandan
+  PASS  flavour copy present: Gula Melaka
+  PASS  flavour copy present: Coffee
+  PASS  flavour copy present: Salted
+  PASS  flavour copy present: Ube
+  PASS  story copy and CTA present
+  PASS  headline copy present
+
+ÔöÇÔöÇ Desktop 1440├ù900 ÔÇö boot & layers
+  PASS  desktop layout is not mobile
+  PASS  U = 1 at 1440├ù900
+  PASS  hero frame width 1600 (cover)
+  PASS  hero frame centred horizontally
+  PASS  hero frame height 900
+  PASS  hero jar x at 49.95% of frame width
+  PASS  orbit jar centred x
+  PASS  orbit jar y = 45.5% vh
+  PASS  orbit jar height 420U
+  PASS  orbit jar tilt ÔêÆ15┬░
+  PASS  carousel centre x
+  PASS  carousel centre y = 45% vh
+  PASS  carousel front jar height 340U
+  PASS  orbit ring radius 0.64 ├ù ring jar height
+  PASS  six GLB jars built with labels
+  PASS  all three embedded font families are loaded
+  PASS  brand wordmark uses Cormorant Garamond
+  PASS  flavour name uses Parisienne
+  PASS  hero canvas visible at T=0
+  PASS  hero poster hidden once the first worker frame is on the canvas
+  PASS  nav visible at T=0
+  PASS  SCROLL hint visible at T=0
+  PASS  #gl hidden at T=0
+  PASS  #story hidden at T=0
+  PASS  #dissA hidden at T=0
+  PASS  #dissB hidden at T=0
+  PASS  #glow hidden at T=0
+  PASS  #orbitBack hidden at T=0
+  PASS  #orbit hidden at T=0
+  PASS  #chunks hidden at T=0
+  PASS  #car hidden at T=0
+  PASS  #storyUI hidden at T=0
+  PASS  stage background is #DED5C4 at T=0
+  PASS  hint opacity 0.6
+  PASS  hero pipeline runs in WebCodecs worker mode on localhost
+  PASS  hero poster uses local assets/images/hero-poster.png
+  PASS  hero canvas backing store 1440 px wide at dpr 1
+  PASS  hero canvas has painted pixels
+  PASS  story video is lazy: not entered at boot
+  PASS  story <video> has no src attribute at boot
+  PASS  story <video> has no poster attribute at boot
+  PASS  story video uses crossorigin=anonymous
+  PASS  story video is muted, looping and playsinline
+  PASS  hero poster requested locally from assets/images/hero-poster.png
+  PASS  story video not requested before entering the story state
+  PASS  no network font requests (fonts are embedded)
+  PASS  GLB jars requested locally from assets/models/
+  PASS  60 fps hero clip A requested locally from assets/videos/clip-a-60.mp4
+  PASS  all requests stay on the local server (plus local data/blob URLs)
+  PASS  every image request loads a local PNG from assets/images/
+  PASS  chunk sheet, hero poster and jar stills load from local assets/images/
+  PASS  no console errors / page errors during boot
+
+ÔöÇÔöÇ Idle compositing ÔÇö hidden layers, render-on-change
+  PASS  T=9: story visible
+  PASS  T=9: story UI visible
+  PASS  T=9: #heroCv hidden
+  PASS  T=9: #heroImg hidden
+  PASS  T=9: #gl hidden
+  PASS  T=9: #dissA hidden
+  PASS  T=9: #dissB hidden
+  PASS  T=9: #glow hidden
+  PASS  T=9: #orbitBack hidden
+  PASS  T=9: #orbit hidden
+  PASS  T=9: #chunks hidden
+  PASS  T=9: #car hidden
+  PASS  T=9: #nav hidden
+  PASS  T=9: #hint hidden
+  PASS  T=9: hero canvas not redrawn while idle
+  PASS  T=9: WebGL stage not rendering while hidden/idle
+  PASS  T=4: WebGL canvas visible
+  PASS  T=4: carousel layer visible
+  PASS  T=4: flavour glow visible
+  PASS  T=4: hero canvas hidden
+  PASS  T=4: hero poster hidden
+  PASS  T=4: story layer hidden
+  PASS  T=4: nav hidden
+  PASS  T=4: orbit layer hidden
+  PASS  T=4: chunks hidden
+  PASS  T=4: orbit ring hidden
+  PASS  T=4: dissolve A hidden
+  PASS  T=4: dissolve B hidden
+  PASS  T=4: hint hidden
+  PASS  T=4: stage background #17130A
+  PASS  T=4: WebGL renders zero times during 0.9 s idle
+  PASS  T=4: hero canvas not redrawn while idle
+  PASS  T=4.5: WebGL settles and stops rendering
+  PASS  T=4.5: hero canvas idle
+  PASS  T=0.5: hero canvas released after the dissolve
+  PASS  T=0.5: hero poster hidden after the dissolve
+  PASS  T=0.5: dissolve A hidden after completion
+  PASS  T=0.5: nav hidden
+  PASS  T=0.5: WebGL jar canvas visible
+  PASS  T=0.5: stage background #F6F3EE
+  PASS  T=0.5: WebGL idle after settling
+  PASS  T=0.5: hero canvas not decoding/redrawing while inactive
+  PASS  T=2.7: stage background #17130A
+  PASS  T=2.7: carousel layer fading in
+  PASS  T=2.7: glow fading in
+  PASS  T=2.7: orbit ring gone
+  PASS  T=2.7: jar visible
+  PASS  T=1.9: orbit layer visible
+  PASS  T=1.9: orbit title revealed
+  PASS  T=1.9: all five callouts revealed
+  PASS  jump out of the orbit range: orbit layer hidden
+  PASS  orbit callouts hidden after leaving the orbit range
+  PASS  orbit title & subtitle hidden after leaving the orbit range
+  PASS  back at T=0: hero canvas re-activates and repaints
+  PASS  back at T=0: poster stays hidden when the canvas is ready
+  PASS  back at T=0: nav visible
+  PASS  back at T=0: SCROLL hint visible
+  PASS  back at T=0: WebGL canvas hidden
+  PASS  back at T=0: story hidden
+  PASS  back at T=0: story text / stats / CTA children hidden (no bleed over the hero)
+  PASS  back at T=0: frame 0 drawn from cache
+  PASS  back at T=0: stage background #DED5C4
+  PASS  back at T=0: hero canvas stable while idle
+  PASS  back at T=0: WebGL idle while hidden
+
+ÔöÇÔöÇ Desktop screenshots (tests/shots)
+  PASS  18 desktop screenshots written for visual review
+
+ÔöÇÔöÇ Desktop ÔÇö final request & error audit
+  PASS  no console errors / page errors over the whole desktop session
+  PASS  no failed network requests
+  PASS  no requests outside the local server for the whole session
+  PASS  no external requests attempted (offline guard) over the whole desktop session
+  PASS  three.js addons loaded from the local vendored import-map path
+  PASS  three core loaded from the local vendored import-map path
+  PASS  all six jar GLBs requested from local assets/models/
+  PASS  GLB URLs match the local assets/models/jar-<key>.glb template
+  PASS  60 fps hero clips fetched locally from assets/videos/
+
+ÔöÇÔöÇ Lite desktop (?no3d) ÔÇö WebGL stage skipped
+  PASS  ?no3d flag active
+  PASS  #gl stays hidden in lite mode
+  PASS  jar world not initialised in lite mode
+  PASS  hero WebCodecs worker still starts in lite mode
+  PASS  no three.js modules requested in lite mode
+  PASS  no external requests attempted in lite desktop session
+
+ÔöÇÔöÇ Input ÔÇö hero scrub, handoff & inertia suppression
+  PASS  wheel preventDefault in hero mode
+  PASS  600 px wheel ÔåÆ heroTarget +0.25
+  PASS  heroP eases toward heroTarget
+  PASS  still at T=0 while scrubbing
+  PASS  line-mode wheel preventDefault
+  PASS  heroTarget clamps to 1
+  PASS  handoff waits until heroP > 0.985
+  PASS  handoff begins only once heroP nears 1
+  PASS  inertia stream after handoff never queues a step
+  PASS  Tt stays 1 throughout the suppressed stream
+  PASS  T tweens 0 ÔåÆ 1 during handoff
+  PASS  handoff arrives at T=1
+  PASS  queue stays empty after the suppressed stream
+  PASS  first wheel after a ÔëÑ180 ms quiet gap is a fresh gesture ÔåÆ 1ÔåÆ2 fires at once
+  PASS  the fresh step starts from T=1
+  PASS  T is moving toward 2
+
+ÔöÇÔöÇ Input ÔÇö queued step, latest-intent reversal, spike detection
+  PASS  fresh wheel gesture at T=2 fires 2ÔåÆ3
+  PASS  one deep queue: step requested mid-tween is held (queued = +1)
+  PASS  steady stream does not replace the queued step
+  PASS  reverse momentum spike overwrites the slot with the latest intent (ÔêÆ1)
+  PASS  on arrival at 3 the queued reversal fires (Tt = 2)
+  PASS  reversal starts exactly from the integer boundary T=3
+  PASS  reversal completes back at T=2
+  PASS  queue is empty after firing
+
+ÔöÇÔöÇ Input ÔÇö carousel cooldown (1100 ms) & tween timing (750 ms)
+  PASS  wheel at T=3 fires 3ÔåÆ4
+  PASS  carousel step tween lasts Ôëê 750 ms (wall clock incl. hitches)
+  PASS  wheel right after arrival does not fire immediately (cooldown)
+  PASS  step requested during cooldown is queued
+  PASS  Tt stays 4 during cooldown
+  PASS  queued step fires ~1100 ms after the previous fired step (never earlier)
+  PASS  queued step starts from the integer boundary T=4
+  PASS  carousel reaches T=5
+  PASS  queue drained
+
+ÔöÇÔöÇ Input ÔÇö hero keys
+  PASS  hero ArrowDown is prevented
+  PASS  ArrowDown / PageDown / Space add +0.16 to heroTarget
+  PASS  PageDown adds +0.16
+  PASS  second ArrowDown adds +0.16
+  PASS  Space adds +0.16
+  PASS  Space on a focused button does not scrub the hero
+  PASS  Space on a button is left to the button (not prevented)
+  PASS  ArrowUp subtracts 0.16
+  PASS  heroTarget clamps at 0
+
+ÔöÇÔöÇ Carousel ÔÇö arrows, flavours, basket
+  PASS  prev arrow disabled at T=3
+  PASS  next arrow enabled at T=3
+  PASS  Add to basket pill enabled at T=3
+  PASS  disabled arrow has pointer-events: none
+  PASS  enabled arrow accepts pointer events
+  PASS  pill accepts pointer events
+  PASS  disabled arrow chevron dimmed
+  PASS  next arrow click steps 3ÔåÆ4
+  PASS  tween is running
+  PASS  both arrows locked while the carousel is in motion
+  PASS  prev arrow enabled at T=4
+  PASS  flavour name switches to Pandan
+  PASS  flavour description switches to Pandan copy
+  PASS  flavour name ink #AED482
+  PASS  flavourIndex = 1
+  PASS  prev arrow returns to Classic
+  PASS  Add to basket pill registers clicks
+  PASS  T=3: flavour name Classic
+  PASS  T=3: description copy
+  PASS  T=3: ink colour rgb(235, 190, 124)
+  PASS  T=3: flavourIndex 0
+  PASS  T=3: flavour text fully visible
+  PASS  T=4: flavour name Pandan
+  PASS  T=4: description copy
+  PASS  T=4: ink colour rgb(174, 212, 130)
+  PASS  T=4: flavourIndex 1
+  PASS  T=4: flavour text fully visible
+  PASS  T=5: flavour name Gula Melaka
+  PASS  T=5: description copy
+  PASS  T=5: ink colour rgb(217, 150, 94)
+  PASS  T=5: flavourIndex 2
+  PASS  T=5: flavour text fully visible
+  PASS  T=6: flavour name Coffee
+  PASS  T=6: description copy
+  PASS  T=6: ink colour rgb(207, 160, 122)
+  PASS  T=6: flavourIndex 3
+  PASS  T=6: flavour text fully visible
+  PASS  T=7: flavour name Salted
+  PASS  T=7: description copy
+  PASS  T=7: ink colour rgb(244, 237, 223)
+  PASS  T=7: flavourIndex 4
+  PASS  T=7: flavour text fully visible
+  PASS  T=8: flavour name Ube
+  PASS  T=8: description copy
+  PASS  T=8: ink colour rgb(190, 146, 242)
+  PASS  T=8: flavourIndex 5
+  PASS  T=8: flavour text fully visible
+  PASS  T=8: prev enabled, next disabled, basket enabled
+  PASS  carousel layer hidden at T=9
+  PASS  all carousel controls disabled & non-interactive at T=9
+  PASS  controls not clickable below T=3
+
+ÔöÇÔöÇ Input ÔÇö post-hero keyboard
+  PASS  post-hero ArrowDown is prevented
+  PASS  ArrowDown steps 4ÔåÆ5
+  PASS  ArrowUp mid-tween queues a reversal
+  PASS  Space on a focused button leaves the queue untouched
+  PASS  queued reversal returns to T=4
+  PASS  Space on window steps 6ÔåÆ7
+  PASS  PageDown steps 6ÔåÆ7
+  PASS  PageUp mid-tween queues a reversal
+  PASS  keyboard reversal settles at T=6
+
+ÔöÇÔöÇ Lite desktop ÔÇö input audit
+  PASS  no console/page errors across lite desktop input suites
+  PASS  no failed network requests in lite desktop input suites
+
+ÔöÇÔöÇ Story ÔÇö lazy video, playback, reveals & leaving
+  PASS  T=8: story video still not requested
+  PASS  T=8: no src on story video
+  PASS  T=8: story layer hidden
+  PASS  T=8: carousel layer still visible
+  PASS  T=8.4 (not > 8.4): story entry has not triggered
+  PASS  T=8.4: story layer hidden
+  PASS  T=8.4: story UI hidden
+  PASS  requestStep(1) at T=8 starts 8ÔåÆ9
+  PASS  Tt = 9
+  PASS  T crossed 8.45 mid-tween
+  PASS  story entered as soon as T > 8.4
+  PASS  story video src assigned lazily on entry
+  PASS  story layer visible at T > 8.45
+  PASS  story video fades in (opacity between 0 and 1 mid-tween)
+  PASS  story UI still hidden before T = 8.55
+  PASS  story UI becomes visible at T ÔëÑ 8.55
+  PASS  story title is mid-reveal at T Ôëê 8.56
+  PASS  8ÔåÆ9 tween lasts Ôëê 2.0 s (2000 ms authored; wall clock incl. hitches)
+  PASS  story video src is the local assets/videos/story-loop.mp4
+  PASS  story poster is the local assets/images/story-poster.png
+  PASS  story layer visible at T=9
+  PASS  story UI visible at T=9
+  PASS  story video is ready and playing at T=9
+  PASS  story video currentTime advances
+  PASS  local story video requested on first entry
+  PASS  story video opacity reaches 1
+  PASS  story reveal complete: title
+  PASS  story reveal complete: script
+  PASS  story reveal complete: paragraph
+  PASS  story reveal complete: rule
+  PASS  story reveal complete: pill
+  PASS  all three stat columns revealed
+  PASS  Shop now pill enabled at T=9
+  PASS  Shop now pill accepts pointer events at T=9
+  PASS  Shop now pill background is ink #51372B
+  PASS  Shop now pill text is cream #F3EEE6
+  PASS  stage background is story #E7DFD2 at T=9
+  PASS  story title reads FROM A HAWKER / STALL
+  PASS  stat columns copy & order
+  PASS  Shop now click handled at T=9
+  PASS  story UI hidden at T=8.49
+  PASS  T=8.56: UI just appearing, title still faint, pill not yet clickable
+  PASS  story video pauses when leaving the story state
+  PASS  storyActive false after leaving
+  PASS  story layer hidden at T=8.0
+  PASS  story UI hidden at T=8.0
+  PASS  story text / stats / CTA children are hidden again after leaving (no inline-visibility leak)
+  PASS  story video keeps its src after leaving (no reload)
+  PASS  paused story video does not advance
+  PASS  carousel layer visible again at T=8.0
+  PASS  re-entering at T=9 resumes playback
+  PASS  leaving and re-entering the story does not re-request the video
+  PASS  requestStep(-1) at T=9 steps back
+  PASS  Tt = 8 on the way back
+  PASS  9ÔåÆ8 tween lasts Ôëê 2.0 s (wall clock incl. hitches)
+  PASS  arrives back at T=8
+  PASS  story video pauses when stepping back
+  PASS  story layer hidden at T=8
+  PASS  no console/page errors across story suite
+
+ÔöÇÔöÇ Lite desktop ÔÇö story audit
+  PASS  no failed network requests in the story suite
+
+ÔöÇÔöÇ Mobile 390├ù844 (lite) ÔÇö layout, callouts, touch
+  PASS  root has .is-mobile
+  PASS  mobile input suite runs in ?no3d lite mode (no WebGL stalls)
+  PASS  layout.mobile true
+  PASS  U = 390/1440 on mobile
+  PASS  uM = 1 at 390├ù844
+  PASS  hero frame fits inside 1.9vw ├ù 1.15vh
+  PASS  mobile hero frame width 741
+  PASS  mobile hero frame height Ôëê 416.8
+  PASS  hero jar x anchored at 49.95% of the fitted frame
+  PASS  orbit centred at 50vw
+  PASS  orbit y at 40vh
+  PASS  orbit jar 210uM
+  PASS  orbit tilt ÔêÆ15┬░
+  PASS  carousel centre 50vw
+  PASS  carousel y at 43vh
+  PASS  carousel jar 230uM
+  PASS  mobile ring radius 0.66 ├ù ring jar height
+  PASS  touchmove is prevented in hero mode
+  PASS  40 px swipe steps add 0.04 each (├ù2.4 scaling ÔåÆ 0.4)
+  PASS  hero still at T=0 after a partial swipe
+  PASS  long swipe drives the hero to handoff (Tt=1)
+  PASS  heroTarget reaches 1
+  PASS  remaining touch movement after handoff does not queue another step
+  PASS  touch movement below 70 px never steps
+  PASS  70 px+ upward swipe fires one step (1ÔåÆ2)
+  PASS  continued movement in the same touch does not fire again
+  PASS  no queued step from the same touch gesture
+  PASS  downward swipe returns 2ÔåÆ1
+  PASS  five callouts rendered
+  PASS  callout 0 revealed at T=1.9
+  PASS  callout 0 clamped inside the 8px viewport margins
+  PASS  callout 1 revealed at T=1.9
+  PASS  callout 1 clamped inside the 8px viewport margins
+  PASS  callout 2 revealed at T=1.9
+  PASS  callout 2 clamped inside the 8px viewport margins
+  PASS  callout 3 revealed at T=1.9
+  PASS  callout 3 clamped inside the 8px viewport margins
+  PASS  callout 4 revealed at T=1.9
+  PASS  callout 4 clamped inside the 8px viewport margins
+  PASS  callout 0 dot placement (after)
+  PASS  callout 1 dot placement (before)
+  PASS  callout 2 dot placement (after)
+  PASS  callout 3 dot placement (before)
+  PASS  callout 4 dot placement (before)
+  PASS  callouts 0 & 1 do not overlap
+  PASS  callouts 0 & 2 do not overlap
+  PASS  callouts 0 & 3 do not overlap
+  PASS  callouts 0 & 4 do not overlap
+  PASS  callouts 1 & 2 do not overlap
+  PASS  callouts 1 & 3 do not overlap
+  PASS  callouts 1 & 4 do not overlap
+  PASS  callouts 2 & 3 do not overlap
+  PASS  callouts 2 & 4 do not overlap
+  PASS  callouts 3 & 4 do not overlap
+  PASS  orbit title sits below the callouts and is fully revealed
+  PASS  orbit title inside viewport
+  PASS  mobile control prevBtn inside viewport
+  PASS  mobile control basketBtn inside viewport
+  PASS  mobile control nextBtn inside viewport
+  PASS  mobile arrows: prev disabled, next enabled at T=3
+  PASS  tap on next arrow advances to Pandan
+  PASS  tap on Add to basket increments counter
+  PASS  mobile story video pinned to the top
+  PASS  mobile story video occupies 54% of the viewport height
+  PASS  mobile story video spans the full width
+  PASS  mobile story text block starts below the video (top 56%)
+  PASS  mobile story content fits on screen
+  PASS  mobile story UI visible at T=9
+  PASS  mobile Shop now enabled
+  PASS  mobile story video playing
+  PASS  no console/page errors on mobile (lite)
+
+ÔöÇÔöÇ Mobile 390├ù844 (full 3D) ÔÇö screenshots
+  PASS  full mobile page has mobile layout with 3D enabled
+  PASS  mobile full page built all six 3D jars
+  PASS  no console/page errors on full mobile page
+
+ÔöÇÔöÇ Tablet 768├ù1024 ÔÇö layout & screenshots
+  PASS  768├ù1024 portrait uses the mobile layout
+  PASS  uM scales with viewport (768/390 capped by height/844 ÔåÆ 1024/844)
+  PASS  tablet callout 0 inside viewport
+  PASS  tablet callout 1 inside viewport
+  PASS  tablet callout 2 inside viewport
+  PASS  tablet callout 3 inside viewport
+  PASS  tablet callout 4 inside viewport
+  PASS  tablet callouts 0/1 do not overlap
+  PASS  tablet callouts 0/2 do not overlap
+  PASS  tablet callouts 0/3 do not overlap
+  PASS  tablet callouts 0/4 do not overlap
+  PASS  tablet callouts 1/2 do not overlap
+  PASS  tablet callouts 1/3 do not overlap
+  PASS  tablet callouts 1/4 do not overlap
+  PASS  tablet callouts 2/3 do not overlap
+  PASS  tablet callouts 2/4 do not overlap
+  PASS  tablet callouts 3/4 do not overlap
+  PASS  no console/page errors on tablet
+
+ÔöÇÔöÇ Reduced motion ÔÇö snap dissolves & 0.25 s steps
+  PASS  prefers-reduced-motion is detected
+  PASS  timing suite runs with ?no3d (no WebGL stalls)
+  PASS  white dissolve hidden while raw progress < 0.5
+  PASS  white dissolve snaps to full fill at raw progress ÔëÑ 0.5
+  PASS  white dissolve releases once the stage colour catches up (T ÔëÑ 0.45)
+  PASS  stage is #F6F3EE after the snap (T=0.46)
+  PASS  dark dissolve hidden before the midpoint
+  PASS  dark dissolve snaps full at raw ÔëÑ 0.5 (T=2.25)
+  PASS  dark dissolve releases at T ÔëÑ 2.35
+  PASS  stage is #17130A after the dark snap
+  PASS  cream dissolve hidden before the midpoint
+  PASS  cream dissolve snaps full at raw ÔëÑ 0.5 (T=8.3)
+  PASS  cream dissolve releases at T ÔëÑ 8.45
+  PASS  stage is #E7DFD2 after the cream snap
+  PASS  story layer visible at T=8.46
+  PASS  reduced-motion 2ÔåÆ3 step Ôëê 0.25 s (wall clock incl. hitches)
+  PASS  reduced-motion carousel step Ôëê 0.25 s (wall clock incl. hitches)
+  PASS  reduced-motion 8ÔåÆ9 step Ôëê 0.25 s (wall clock incl. hitches)
+  PASS  carousel cooldown (1100 ms) still gates the next step in reduced motion
+  PASS  no console/page errors in reduced-motion context
+
+ÔöÇÔöÇ Hero fallback pipeline (25 fps <video> ÔåÆ rVFC capture)
+  PASS  fallback suite runs with ?no3d (no WebGL stalls)
+  PASS  no 60 fps clip requests are issued once fallback takes over
+  PASS  fallback mode engages on worker failure
+  PASS  fallbackMode flag set
+  PASS  fallback clip A uses 130 frames (25 fps)
+  PASS  fallback clip B uses 130 frames (25 fps)
+  PASS  all 130 frames captured from clip A
+  PASS  all 130 frames captured from clip B
+  PASS  fallback reason recorded
+  PASS  fallback fetched the two local 25 fps clips
+  PASS  fallback video URLs resolve to the local 25 fps clips
+    (fallback first frame 272 ms, both clips 25084 ms)
+  PASS  fallback frames are painted on the hero canvas
+  PASS  fallback clip A frame maps to progress (split 0.66)
+  PASS  fallback clip B frame maps to progress (split 0.66)
+  PASS  no external network requests attempted in fallback pipeline
+  PASS  no console/page errors in fallback pipeline
+
+ÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉÔòÉ
+  455/455 checks passed
+  All checks passed. Screenshots for visual review are in tests/shots/.

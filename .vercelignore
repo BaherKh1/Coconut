@@ -1,0 +1,8 @@
+# Only the built page and its local runtime payload are uploaded to Vercel.
+node_modules/
+src/
+scripts/
+tests/
+README.md
+package.json
+package-lock.json
